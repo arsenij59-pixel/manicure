@@ -1,0 +1,73 @@
+/* ---------- Планшеты ---------- */
+@media (max-width: 1024px) {
+  .hero { padding: 120px 0 72px; }
+  .hero__inner { gap: 40px; }
+  .services__grid { grid-template-columns: repeat(2, 1fr); }
+  .portfolio__grid { grid-template-columns: repeat(2, 1fr); }
+  .about__inner,
+  .contacts__inner,
+  .booking__grid { gap: 40px; }
+  .section { padding: 72px 0; }
+}
+
+/* ---------- Мобильные ---------- */
+@media (max-width: 768px) {
+  .header__inner { height: 64px; }
+  .nav,
+  .header__phone,
+  .header__actions .btn { display: none; }
+  .burger { display: flex; }
+
+  .hero { padding: 96px 0 56px; }
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .hero__media {
+    aspect-ratio: 4 / 5;
+    max-height: 60vh;
+    order: -1;
+  }
+  .hero__lead { font-size: 1rem; }
+
+  .trust__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .trust__num { font-size: 2rem; }
+
+  .services__grid,
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .about__inner,
+  .contacts__inner,
+  .booking__grid {
+    grid-template-columns: 1fr;
+  }
+  .about__photo { aspect-ratio: 4 / 5; }
+
+  .review { padding: 24px 22px; }
+  .review__text { font-size: 1.15rem; }
+
+  .booking-form { padding: 24px; }
+
+  .footer__inner { flex-direction: column; align-items: flex-start; }
+
+  .sticky-cta {
+    left: 16px; right: 16px;
+    bottom: 16px;
+    transform: translateY(120%);
+    width: calc(100% - 32px);
+    padding: 16px 24px;
+    font-size: 1rem;
+  }
+  .sticky-cta.is-visible {
+    transform: translateY(0);
+  }
+  .sticky-cta:active {
+    transform: translateY(0) scale(0.97);
+  }
+}
