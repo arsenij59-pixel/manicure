@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Студия маникюра — аккуратно, стерильно, надолго</title>
+  <meta name="description" content="Спокойная студия маникюра: аккуратные формы, стерильные инструменты, покрытие, которое держится три недели." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- 1. ШАПКА -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="На главную">ATELIER&nbsp;NAILS</a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <ul class="nav__list">
+        <li><a href="#services" class="nav__link">Услуги</a></li>
+        <li><a href="#portfolio" class="nav__link">Работы</a></li>
+        <li><a href="#about" class="nav__link">Мастер</a></li>
+        <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+        <li><a href="#contacts" class="nav__link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a href="tel:+70000000000" class="header__phone">+7 (000) 000-00-00</a>
+      <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+    </div>
+
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu__overlay" data-menu-close></div>
+  <aside class="mobile-menu__panel">
+    <button class="mobile-menu__close" aria-label="Закрыть меню" data-menu-close>×</button>
+    <ul class="mobile-menu__list">
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#portfolio">Работы</a></li>
+      <li><a href="#about">Мастер</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#booking">Запись</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+    <a href="tel:+70000000000" class="mobile-menu__phone">+7 (000) 000-00-00</a>
+  </aside>
+</div>
+
+<main id="top">
+
+  <!-- 2. ПЕРВЫЙ ЭКРАН -->
+  <section class="hero" data-reveal>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <h1 class="hero__title">
+          <span class="hero__line">Маникюр, который</span>
+          <span class="hero__line">выглядит <span class="accent-word">дорого
+            <svg class="underline" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2,8 Q60,2 120,6 T238,5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span></span>
+          <span class="hero__line">и носится долго</span>
+        </h1>
+        <p class="hero__lead">
+          Стерильные инструменты в крафт-пакетах, аккуратные формы и покрытие,
+          которое не цепляется и через три недели выглядит ухоженно.
+        </p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary">Записаться</a>
+          <a href="#portfolio" class="btn btn--ghost">Смотреть работы</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="assets/images/hero.webp" alt="Маникюр в тёплых нюдовых тонах" loading="eager" width="640" height="800" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ПОЛОСА ДОВЕРИЯ -->
+  <section class="trust" aria-label="Почему нас выбирают">
+    <div class="container trust__grid">
+      <div class="trust__item" data-reveal>
+        <div class="trust__num" data-count="7">0</div>
+        <div class="trust__label">лет опыта</div>
+      </div>
+      <div class="trust__item" data-reveal>
+        <div class="trust__num" data-count="1200">0</div>
+        <div class="trust__label">довольных клиентов</div>
+      </div>
+      <div class="trust__item" data-reveal>
+        <div class="trust__icon">✦</div>
+        <div class="trust__label">стерилизация в крафт-пакетах</div>
+      </div>
+      <div class="trust__item" data-reveal>
+        <div class="trust__icon">✧</div>
+        <div class="trust__label">премиальные материалы</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. УСЛУГИ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Услуги</p>
+        <h2 class="section__title">Спокойно, аккуратно, по делу</h2>
+      </header>
+
+      <div class="services__grid">
+        <article class="service-card" data-reveal>
+          <h3 class="service-card__title">Маникюр</h3>
+          <p class="service-card__meta">60–90 мин · 3 500 ₽</p>
+          <p class="service-card__desc">Аппаратный, комбинированный, с укреплением.</p>
+          <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+        </article>
+        <article class="service-card" data-reveal>
+          <h3 class="service-card__title">Педикюр</h3>
+          <p class="service-card__meta">75–100 мин · 4 500 ₽</p>
+          <p class="service-card__desc">Аккуратная обработка, комфорт, покрытие.</p>
+          <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+        </article>
+        <article class="service-card" data-reveal>
+          <h3 class="service-card__title">Наращивание</h3>
+          <p class="service-card__meta">120–150 мин · 5 500 ₽</p>
+          <p class="service-card__desc">Гель, формы под вашу длину и задачу.</p>
+          <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+        </article>
+        <article class="service-card" data-reveal>
+          <h3 class="service-card__title">Дизайн</h3>
+          <p class="service-card__meta">+20–40 мин · от 800 ₽</p>
+          <p class="service-card__desc">Минималистичный или авторский — обсудим.</p>
+          <a href="#booking" class="btn btn--primary btn--sm">Записаться</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ПОРТФОЛИО -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Работы</p>
+        <h2 class="section__title">Только свои фото</h2>
+      </header>
+
+      <div class="portfolio__filters" role="tablist" aria-label="Фильтры работ" data-reveal>
+        <button class="chip is-active" data-filter="all">Все</button>
+        <button class="chip" data-filter="nude">Нюд</button>
+        <button class="chip" data-filter="french">Френч</button>
+        <button class="chip" data-filter="design">Дизайн</button>
+        <button class="chip" data-filter="pedicure">Педикюр</button>
+      </div>
+
+      <div class="portfolio__grid" id="portfolio-grid">
+        <button class="portfolio-card" data-tags="nude" data-reveal>
+          <img src="assets/images/work-1.webp" alt="Нюдовый маникюр" loading="lazy" width="400" height="500" />
+          <span class="portfolio-card__zoom">↗</span>
+        </button>
+        <button class="portfolio-card" data-tags="french" data-reveal>
+          <img src="assets/images/work-2.webp" alt="Тонкий френч" loading="lazy" width="400" height="500" />
+          <span class="portfolio-card__zoom">↗</span>
+        </button>
+        <button class="portfolio-card" data-tags="design" data-reveal>
+          <img src="assets/images/work-3.webp" alt="Минималистичный дизайн" loading="lazy" width="400" height="500" />
+          <span class="portfolio-card__zoom">↗</span>
+        </button>
+        <button class="portfolio-card" data-tags="pedicure" data-reveal>
+          <img src="assets/images/work-4.webp" alt="Педикюр" loading="lazy" width="400" height="500" />
+          <span class="portfolio-card__zoom">↗</span>
+        </button>
+        <button class="portfolio-card" data-tags="nude" data-reveal>
+          <img src="assets/images/work-5.webp" alt="Тёплый нюд" loading="lazy" width="400" height="500" />
+          <span class="portfolio-card__zoom">↗</span>
+        </button>
+        <button class="portfolio-card" data-tags="french" data-reveal>
+          <img src="assets/images/work-6.webp" alt="Френч с тонкой линией" loading="lazy" width="400" height="500" />
+          <span class="portfolio-card__zoom">↗</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. О МАСТЕРЕ -->
+  <section class="section about" id="about">
+    <div class="container about__inner">
+      <div class="about__photo" data-reveal>
+        <img src="assets/images/master.webp" alt="Мастер за работой" loading="lazy" width="600" height="700" />
+      </div>
+      <div class="about__text" data-reveal>
+        <p class="eyebrow">Мастер</p>
+        <h2 class="section__title">Анна — про аккуратность и уважение к вашему времени</h2>
+        <p>Семь лет в профессии, регулярные сертификаты, спокойный темп без спешки и суеты.</p>
+        <p>Работаю с натуральной ногтевой пластиной и бережными материалами. Никаких «пяти клиентов в час».</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ОТЗЫВЫ -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Отзывы</p>
+        <h2 class="section__title">Что говорят клиенты</h2>
+      </header>
+
+      <div class="reviews__slider" data-reveal>
+        <article class="review is-active">
+          <p class="review__text">«Хожу год. Всё стабильно, чисто, красиво. Маникюр держится три недели без сколов».</p>
+          <p class="review__author">— Мария</p>
+        </article>
+        <article class="review">
+          <p class="review__text">«Спокойное место, никакой суеты. Форма идеальная, работа аккуратная».</p>
+          <p class="review__author">— Ольга</p>
+        </article>
+        <article class="review">
+          <p class="review__text">«Первый раз вышла без ощущения, что торопят. Всё объяснили и показали».</p>
+          <p class="review__author">— Екатерина</p>
+        </article>
+
+        <div class="reviews__controls">
+          <button class="reviews__nav" data-review-prev aria-label="Предыдущий отзыв">‹</button>
+          <button class="reviews__nav" data-review-next aria-label="Следующий отзыв">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ЗАПИСЬ -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Запись</p>
+        <h2 class="section__title">Удобное время — онлайн</h2>
+      </header>
+
+      <div class="booking__grid">
+        <div class="booking__widget" data-reveal>
+          <!-- Сюда вставить виджет YClients / Dikidi -->
+          <div class="widget-placeholder">Виджет онлайн-записи (YClients / Dikidi)</div>
+        </div>
+
+        <form class="booking-form" id="booking-form" data-reveal novalidate>
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required />
+            <label for="name">Имя</label>
+          </div>
+          <div class="field">
+            <input type="tel" id="phone" name="phone" placeholder=" " required />
+            <label for="phone">Телефон</label>
+          </div>
+          <div class="field">
+            <select id="service" name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Маникюр</option>
+              <option>Педикюр</option>
+              <option>Наращивание</option>
+              <option>Дизайн</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <p class="booking-form__note">Мы перезвоним в течение рабочего дня.</p>
+          <p class="booking-form__success" hidden>Спасибо! Мы свяжемся с вами.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. КОНТАКТЫ -->
+  <section class="section contacts" id="contacts">
+    <div class="container contacts__inner">
+      <div class="contacts__info" data-reveal>
+        <p class="eyebrow">Контакты</p>
+        <h2 class="section__title">Ждём вас</h2>
+        <p>Город, улица, 12</p>
+        <p>Ежедневно, 10:00–21:00</p>
+        <p><a href="tel:+70000000000" class="link">+7 (000) 000-00-00</a></p>
+        <div class="contacts__messengers">
+          <a href="https://wa.me/70000000000" class="messenger" aria-label="WhatsApp">WhatsApp</a>
+          <a href="https://t.me/" class="messenger" aria-label="Telegram">Telegram</a>
+        </div>
+        <a href="#" class="btn btn--ghost">Построить маршрут</a>
+      </div>
+      <div class="contacts__map" data-reveal>
+        <!-- Карта (вставьте iframe) -->
+        <div class="map-placeholder">Карта</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 10. ПОДВАЛ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© 2026 ATELIER NAILS · ИП Иванова А. А.</p>
+    <a href="#">Политика конфиденциальности</a>
+    <div class="footer__socials">
+      <a href="#">Instagram</a>
+      <a href="#">Telegram</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Липкая кнопка «Записаться» -->
+<a href="#booking" class="sticky-cta" id="sticky-cta">Записаться</a>
+
+<!-- Лайтбокс для портфолио -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" aria-label="Закрыть">×</button>
+  <img src="" alt="" class="lightbox__img" />
+</div>
+
+<script src="js/menu.js"></script>
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/reviews.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
