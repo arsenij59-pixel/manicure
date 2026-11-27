@@ -1,0 +1,182 @@
+/* ---------- Кнопки ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: transform 0.25s var(--ease),
+              box-shadow 0.25s var(--ease),
+              background-color 0.25s var(--ease),
+              color 0.25s var(--ease);
+  will-change: transform;
+}
+.btn--sm { padding: 10px 20px; font-size: 0.85rem; }
+.btn--primary {
+  background: var(--accent);
+  color: var(--bg);
+  box-shadow: 0 2px 8px rgba(122, 46, 58, 0.2);
+}
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(122, 46, 58, 0.28);
+}
+.btn--primary:active { transform: scale(0.98); }
+
+.btn--ghost {
+  border: 1px solid var(--text);
+  color: var(--text);
+}
+.btn--ghost:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+.btn--ghost:active { transform: scale(0.98); }
+
+/* ---------- Ссылки в навигации с подчёркиванием слева-направо ---------- */
+.nav__link {
+  position: relative;
+  padding: 6px 0;
+  font-size: 0.9rem;
+}
+.nav__link::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 100%; height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s var(--ease);
+}
+.nav__link:hover::after { transform: scaleX(1); }
+
+/* ---------- Chips (фильтры портфолио) ---------- */
+.chip {
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--text);
+  background: transparent;
+  transition: background-color 0.25s var(--ease),
+              border-color 0.25s var(--ease),
+              color 0.25s var(--ease);
+}
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chip.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+
+/* ---------- Поля формы ---------- */
+.field {
+  position: relative;
+  margin-bottom: 22px;
+}
+.field input,
+.field select {
+  width: 100%;
+  padding: 18px 16px 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  outline: none;
+  transition: border-color 0.25s var(--ease),
+              box-shadow 0.25s var(--ease);
+  appearance: none;
+}
+.field select { padding-top: 18px; }
+
+.field label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.95rem;
+  color: var(--muted);
+  pointer-events: none;
+  transition: transform 0.25s var(--ease),
+              font-size 0.25s var(--ease),
+              color 0.25s var(--ease);
+}
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label {
+  transform: translateY(-22px);
+  font-size: 0.72rem;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.field input:focus,
+.field select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(122, 46, 58, 0.12);
+}
+
+/* ---------- Липкая кнопка «Записаться» ---------- */
+.sticky-cta {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 120%);
+  z-index: 40;
+  padding: 14px 28px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 500;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.4s var(--ease), opacity 0.4s var(--ease);
+  opacity: 0;
+  pointer-events: none;
+}
+.sticky-cta.is-visible {
+  transform: translate(-50%, 0);
+  opacity: 1;
+  pointer-events: auto;
+  animation: pulseOnce 0.9s var(--ease) 0.4s;
+}
+.sticky-cta:active { transform: translate(-50%, 0) scale(0.97); }
+
+/* ---------- Лайтбокс ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(30, 26, 24, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
+  padding: 24px;
+}
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.lightbox__img {
+  max-width: 100%;
+  max-height: 90vh;
+  border-radius: var(--radius);
+  transform: scale(0.96);
+  transition: transform 0.35s var(--ease);
+}
+.lightbox.is-open .lightbox__img { transform: scale(1); }
+.lightbox__close {
+  position: absolute;
+  top: 20px; right: 24px;
+  font-size: 2rem;
+  color: var(--bg);
+  line-height: 1;
+}
